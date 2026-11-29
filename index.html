@@ -339,7 +339,6 @@ button.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
     start(c,startKey);window.scrollTo(0,0);
   };
   $("reset").onclick=function(){marks=card.c.map(function(x){return x===null});save();render()};
-  $("home").href=dirUrl();
   window.addEventListener("hashchange",showPlay);
 
   updateCount();
